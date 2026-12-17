@@ -1,0 +1,15 @@
+{
+  "schema": "verification-index/v1",
+  "project": "Volta Supply Modular Synth & Audio",
+  "updated_at": "2026-12-17T02:16:31.829861Z",
+  "packages": [
+    {
+      "id": "task-002-volta-supply",
+      "path": "tasks/task-002-volta-supply",
+      "status": "verified",
+      "revision": 1,
+      "score": 100,
+      "seal": "0d0b1b246889f84ba58846a25696589d54e2a4b79902bc50cad68fd1b5945a30"
+    }
+  ]
+}
