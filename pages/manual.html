@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manual | Volta</title>
+    <meta name="description" content="Design stock modular synth shop site with eight audio modules, patch manual, showroom visits, journal, and a rack tray." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body data-page="manual" data-nav="manual">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <header id="site-header" class="site-header"></header>
+
+    <main id="main-content" class="page-main" tabindex="-1">
+      <section class="page-hero">
+        <p class="eyebrow">How the hardware works</p>
+        <h1>A short manual for power, patches, and first sound.</h1>
+        <p class="lede">Everything you need to get a Volta module into a rack safely and hear it on the bench.</p>
+      </section>
+      <section class="section info-section" aria-label="Manual">
+        <div class="info-block">
+          <h2>Power and ribbon cables</h2>
+          <p>Volta modules use standard Eurorack power on a 10-pin ribbon. Match the red stripe to negative twelve volts on both ends.</p>
+          <div class="info-cards"><article class="info-card"><h3>Check twice</h3><p>Match the cable stripe before powering the rack.</p></article><article class="info-card"><h3>Current budget</h3><p>Leave at least 20 percent headroom on the positive rail.</p></article><article class="info-card"><h3>Bench test</h3><p>Every unit runs for an hour before it is boxed.</p></article></div>
+        </div>
+        <div class="info-block">
+          <h2>Patching basics</h2>
+          <p>An oscillator sends voltage to a filter, a filter sends audio to a mixer or output, and modulation changes the shape over time.</p>
+          <ul class="info-list"><li>Start with one cable at a time</li><li>Turn levels down before repatching</li><li>Headphone amp protects your ears while testing</li></ul>
+        </div>
+        <div class="info-block">
+          <h2>Repairs and calibration</h2>
+          <p>Every module ships with a printed schematic and calibration points. If a trimmer drifts, send it back or take it to a local tech; both are covered by the warranty.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
+    <script src="src/components/header.js" defer></script>
+    <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>

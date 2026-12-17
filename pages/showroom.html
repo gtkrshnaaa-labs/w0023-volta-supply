@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Showroom | Volta</title>
+    <meta name="description" content="Design stock modular synth shop site with eight audio modules, patch manual, showroom visits, journal, and a rack tray." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body data-page="showroom" data-nav="showroom">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <header id="site-header" class="site-header"></header>
+
+    <main id="main-content" class="page-main" tabindex="-1">
+      <section class="page-hero">
+        <p class="eyebrow">Try the rack</p>
+        <h1>A quiet room, headphones, and the whole rack patched.</h1>
+        <p class="lede">Book a forty-five minute session at the bench to try modules with your own sequencer or ours.</p>
+      </section>
+      <section class="section info-section" aria-label="Showroom">
+        <div class="info-block">
+          <h2>Session notes</h2>
+          <p>We run the showroom with one visitor group at a time, a clean amplifier, and headphones for everyone.</p>
+          <ul class="info-list"><li>Thursday and Saturday</li><li>45 minute booked slots</li><li>Bring your own case or use the house rack</li></ul>
+        </div>
+        <div class="info-block">
+          <h2>Finding the workshop</h2>
+          <p>The workshop is in the old type foundry building, second courtyard, with a blue steel door.</p>
+          <div class="info-cards"><article class="info-card"><h3>Address</h3><p>Unit 4, Foundry Yard, Rua da Prata.</p></article><article class="info-card"><h3>Getting here</h3><p>Five minutes from Terreiro metro exit.</p></article><article class="info-card"><h3>Access</h3><p>Step-free courtyard entrance and lift to floor two.</p></article></div>
+        </div>
+        <div class="info-block">
+          <h2>Trade and custom builds</h2>
+          <p>Music shops and studios can ask for bench-tested batches and custom panel runs of twenty units or more.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
+    <script src="src/components/header.js" defer></script>
+    <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>
